@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { business, services } from "@/lib/business";
-import { isLive } from "@/lib/site";
 import SpiresLine from "../SpiresLine";
 
 export default function Footer() {
@@ -95,7 +94,6 @@ export default function Footer() {
         <p className="mt-1">
           Accessibility: we aim to meet WCAG 2.1 AA. If anything on this site is hard to use, call {business.phoneDisplay} and we&rsquo;ll help.
         </p>
-        {!isLive && <p className="mt-1">Concept preview by Lee Enterprises Unlimited.</p>}
         <p className="mt-1">
           Built and operated by{" "}
           <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
