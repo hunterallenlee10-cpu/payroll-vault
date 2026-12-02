@@ -96,6 +96,13 @@ export default function Footer() {
           Accessibility: we aim to meet WCAG 2.1 AA. If anything on this site is hard to use, call {business.phoneDisplay} and we&rsquo;ll help.
         </p>
         {!isLive && <p className="mt-1">Concept preview by Lee Enterprises Unlimited.</p>}
+        <p className="mt-1">
+          Built and operated by{" "}
+          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
+            Lee Enterprises Unlimited
+          </a>
+          .
+        </p>
       </div>
     </footer>
   );
